@@ -1,6 +1,6 @@
 ### Hi, I'm Hui 👋
 
-Software engineer in test, building test automation for payment systems. Ten years in quality, eight of them in payments: currently at Fortnox Finans (financial monitoring, AML, inbound & outbound payment flows), previously LeoVegas and Play'n GO.
+Software engineer in test, building test automation for payment systems. Ten years in quality, eight of them in payments, currently in fintech, working on financial monitoring, AML and payment flows.
 
 **Automation:** Playwright · Cypress · Selenium · Cucumber
 **Languages:** Java · Kotlin · TypeScript · JavaScript
