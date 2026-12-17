@@ -11,4 +11,4 @@ Software engineer in test, building test automation for payment systems. Ten yea
 - [cypress-qa-challenge](https://github.com/walkerhwu/cypress-qa-challenge): Cypress UI and API tests, Gherkin boundary-value scenarios and bug reports
 
 #### Elsewhere
-[LinkedIn](https://www.linkedin.com/in/hui-wu-97495697/) · Växjö, Sweden · Mandarin, English, Swedish
+[huiwu.se](https://huiwu.se) · [LinkedIn](https://www.linkedin.com/in/hui-wu-97495697/) · Sweden · Mandarin, English, Swedish
