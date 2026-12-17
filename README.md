@@ -8,7 +8,7 @@ Software engineer in test, building test automation for payment systems. Ten yea
 **Domain:** Payments · AML · API & event-driven testing
 
 #### Featured
-- [hello-brite](https://github.com/walkerhwu/hello-brite): Cypress UI and API tests, Gherkin boundary-value scenarios and bug reports
+- [cypress-qa-challenge](https://github.com/walkerhwu/cypress-qa-challenge): Cypress UI and API tests, Gherkin boundary-value scenarios and bug reports
 
 #### Elsewhere
 [LinkedIn](https://www.linkedin.com/in/hui-wu-97495697/) · Växjö, Sweden · Mandarin, English, Swedish
